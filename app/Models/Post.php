@@ -12,6 +12,13 @@ class Post extends Model
     use HasFactory;
 
     /**
+     * The attributes that are mass assignable.
+     *
+     * @var array
+     */
+    protected $fillable = ['title', 'content'];
+
+    /**
      * Get all of the post's comments.
      */
     public function comments(): MorphMany
